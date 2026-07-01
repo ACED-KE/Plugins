@@ -1,0 +1,26 @@
+{
+  "name": "aced",
+  "owner": {
+    "name": "ACED",
+    "email": "sam@aced.ke"
+  },
+  "description": "Plugins from ACED for Claude. Starting with Workspace Kit.",
+  "version": "0.1.0",
+  "plugins": [
+    {
+      "name": "workspace-kit",
+      "source": "./plugins/workspace-kit",
+      "displayName": "Workspace Kit",
+      "description": "One command sets up your whole Claude workspace — the memory that makes Claude know you, your folders, skills that run themselves, and a self-tidying back-end. For people who don't write code.",
+      "version": "0.1.0",
+      "author": {
+        "name": "ACED",
+        "email": "sam@aced.ke"
+      },
+      "homepage": "https://github.com/aced-ke/plugins/tree/main/plugins/workspace-kit",
+      "repository": "https://github.com/aced-ke/plugins",
+      "license": "MIT",
+      "keywords": ["workspace", "setup", "memory", "claude", "para", "skills", "non-coder", "knowledge-work"]
+    }
+  ]
+}

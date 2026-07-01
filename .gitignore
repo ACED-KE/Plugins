@@ -1,0 +1,7 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+
+# Python bytecode (the transcript parser ships as source only)
+__pycache__/
+*.pyc

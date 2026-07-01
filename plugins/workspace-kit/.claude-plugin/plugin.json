@@ -1,0 +1,11 @@
+{
+  "name": "workspace-kit",
+  "version": "0.1.0",
+  "description": "One guided command that sets up your whole Claude Code workspace for you — a memory system that makes Claude know you, scoped skills, PARA folders, work-tracking, and a self-tidying back-end. Built for non-coders doing knowledge work, solo or as a team. Easy front-end, rich back-end.",
+  "author": {
+    "name": "ACED",
+    "url": "https://aced.ke"
+  },
+  "license": "MIT",
+  "keywords": ["workspace", "installer", "setup", "memory", "claude-md", "para", "skills", "knowledge-work", "non-coder", "productivity", "onboarding", "claude-code"]
+}
